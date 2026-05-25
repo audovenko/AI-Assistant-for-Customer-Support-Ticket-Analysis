@@ -1,0 +1,35 @@
+# MVP runtime
+python-dotenv
+openai
+
+# Retrieval baseline (already often available)
+scikit-learn
+numpy
+
+# Optional: LangGraph (if you keep graph.py approach)
+langgraph
+
+# Optional: SBERT + FAISS (upgrade path)
+sentence-transformers
+faiss-cpu
+torch
+
+# DB integration
+SQLAlchemy>=2.0
+psycopg[binary]
+
+# API
+fastapi
+uvicorn
+pydantic
+gradio
+
+pyjwt
+passlib
+bcrypt
+aiosqlite
+httpx
+aiogram
+
+# Test layer
+pytest

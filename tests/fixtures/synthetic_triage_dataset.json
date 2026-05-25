@@ -1,0 +1,50 @@
+[
+  {
+    "id": "auth_password_reset",
+    "text": "I cannot sign in because the password reset email never arrives and the 2FA code is missing.",
+    "expected_dept_id": "D01",
+    "expected_kb_ids": ["kb_001", "kb_003"]
+  },
+  {
+    "id": "billing_3ds_payment",
+    "text": "Payment failed with a 3DS verification error while paying by card. I also need an invoice.",
+    "expected_dept_id": "D02",
+    "expected_kb_ids": ["kb_002", "kb_005", "kb_006"]
+  },
+  {
+    "id": "subscription_cancel_renewal",
+    "text": "How do I cancel auto renewal and switch my pricing plan before the next billing date?",
+    "expected_dept_id": "D03",
+    "expected_kb_ids": ["kb_007", "kb_008"]
+  },
+  {
+    "id": "refund_chargeback",
+    "text": "I want a refund for an unauthorized charge and need to know the chargeback status.",
+    "expected_dept_id": "D04",
+    "expected_kb_ids": ["kb_009"]
+  },
+  {
+    "id": "api_webhook_500",
+    "text": "Our API webhook returns HTTP 500, the SDK endpoint is broken and requests fail after deployment.",
+    "expected_dept_id": "D10",
+    "expected_kb_ids": []
+  },
+  {
+    "id": "platform_outage",
+    "text": "The platform is down for all our users and multiple endpoints return 5xx errors.",
+    "expected_dept_id": "D18",
+    "expected_kb_ids": []
+  },
+  {
+    "id": "legal_compliance_contract",
+    "text": "We need a DPA, NDA, compliance questionnaire and a signed contract for procurement.",
+    "expected_dept_id": "D15",
+    "expected_kb_ids": []
+  },
+  {
+    "id": "feature_request_export",
+    "text": "Please add a feature request to export dashboards to PDF automatically.",
+    "expected_dept_id": "D20",
+    "expected_kb_ids": []
+  }
+]

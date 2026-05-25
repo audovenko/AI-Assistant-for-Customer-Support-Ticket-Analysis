@@ -1,0 +1,2738 @@
+[
+  {
+    "id": "triage70_001",
+    "case_type": "obvious",
+    "content": "Не могу войти в аккаунт: пароль не подходит, а письмо для сброса пароля не приходит уже второй час.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Не могу войти в аккаунт: пароль не подходит, а письмо для сброса пароля не приходит уже второй час."
+      }
+    ],
+    "expected_dept_id": "D01",
+    "expected_dept_name": "Аккаунт и аутентификация",
+    "acceptable_dept_ids": [
+      "D01"
+    ],
+    "expected_top3_dept_ids": [
+      "D01"
+    ],
+    "expected_kb_ids": [
+      "kb_001",
+      "kb_003"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_001",
+      "external_message_id": "bench-msg-001",
+      "external_thread_id": "bench-thread-001",
+      "content": "Не могу войти в аккаунт: пароль не подходит, а письмо для сброса пароля не приходит уже второй час.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Не могу войти в аккаунт: пароль не подходит, а письмо для сброса пароля не приходит уже второй час."
+  },
+  {
+    "id": "triage70_002",
+    "case_type": "obvious",
+    "content": "Платёж по карте отклоняется на этапе 3DS, хотя лимит и баланс в банке проверены.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Платёж по карте отклоняется на этапе 3DS, хотя лимит и баланс в банке проверены."
+      }
+    ],
+    "expected_dept_id": "D02",
+    "expected_dept_name": "Оплата и биллинг",
+    "acceptable_dept_ids": [
+      "D02"
+    ],
+    "expected_top3_dept_ids": [
+      "D02"
+    ],
+    "expected_kb_ids": [
+      "kb_002",
+      "kb_005"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_002",
+      "external_message_id": "bench-msg-002",
+      "external_thread_id": "bench-thread-002",
+      "content": "Платёж по карте отклоняется на этапе 3DS, хотя лимит и баланс в банке проверены.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Платёж по карте отклоняется на этапе 3DS, хотя лимит и баланс в банке проверены."
+  },
+  {
+    "id": "triage70_003",
+    "case_type": "obvious",
+    "content": "Хочу сменить тариф с базового на профессиональный и отключить автопродление старой подписки.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Хочу сменить тариф с базового на профессиональный и отключить автопродление старой подписки."
+      }
+    ],
+    "expected_dept_id": "D03",
+    "expected_dept_name": "Подписка и тарифы",
+    "acceptable_dept_ids": [
+      "D03"
+    ],
+    "expected_top3_dept_ids": [
+      "D03"
+    ],
+    "expected_kb_ids": [
+      "kb_007"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_003",
+      "external_message_id": "bench-msg-003",
+      "external_thread_id": "bench-thread-003",
+      "content": "Хочу сменить тариф с базового на профессиональный и отключить автопродление старой подписки.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Хочу сменить тариф с базового на профессиональный и отключить автопродление старой подписки."
+  },
+  {
+    "id": "triage70_004",
+    "case_type": "obvious",
+    "content": "Оформил возврат средств неделю назад, но деньги до сих пор не поступили. Нужен статус возврата.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Оформил возврат средств неделю назад, но деньги до сих пор не поступили. Нужен статус возврата."
+      }
+    ],
+    "expected_dept_id": "D04",
+    "expected_dept_name": "Возвраты и чарджбеки",
+    "acceptable_dept_ids": [
+      "D04"
+    ],
+    "expected_top3_dept_ids": [
+      "D04"
+    ],
+    "expected_kb_ids": [
+      "kb_009"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_004",
+      "external_message_id": "bench-msg-004",
+      "external_thread_id": "bench-thread-004",
+      "content": "Оформил возврат средств неделю назад, но деньги до сих пор не поступили. Нужен статус возврата.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Оформил возврат средств неделю назад, но деньги до сих пор не поступили. Нужен статус возврата."
+  },
+  {
+    "id": "triage70_005",
+    "case_type": "obvious",
+    "content": "Заказ оплачен, но трек-номер не обновляется, доставка зависла в статусе 'передано курьеру'.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Заказ оплачен, но трек-номер не обновляется, доставка зависла в статусе 'передано курьеру'."
+      }
+    ],
+    "expected_dept_id": "D05",
+    "expected_dept_name": "Заказы и доставка",
+    "acceptable_dept_ids": [
+      "D05"
+    ],
+    "expected_top3_dept_ids": [
+      "D05"
+    ],
+    "expected_kb_ids": [
+      "kb_011",
+      "kb_012"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_005",
+      "external_message_id": "bench-msg-005",
+      "external_thread_id": "bench-thread-005",
+      "content": "Заказ оплачен, но трек-номер не обновляется, доставка зависла в статусе 'передано курьеру'.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Заказ оплачен, но трек-номер не обновляется, доставка зависла в статусе 'передано курьеру'."
+  },
+  {
+    "id": "triage70_006",
+    "case_type": "obvious",
+    "content": "Получил товар, он не подходит по размеру. Хочу оформить обмен на другой размер.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Получил товар, он не подходит по размеру. Хочу оформить обмен на другой размер."
+      }
+    ],
+    "expected_dept_id": "D06",
+    "expected_dept_name": "Возврат товара и обмен",
+    "acceptable_dept_ids": [
+      "D06"
+    ],
+    "expected_top3_dept_ids": [
+      "D06"
+    ],
+    "expected_kb_ids": [
+      "kb_013",
+      "kb_014"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_006",
+      "external_message_id": "bench-msg-006",
+      "external_thread_id": "bench-thread-006",
+      "content": "Получил товар, он не подходит по размеру. Хочу оформить обмен на другой размер.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Получил товар, он не подходит по размеру. Хочу оформить обмен на другой размер."
+  },
+  {
+    "id": "triage70_007",
+    "case_type": "obvious",
+    "content": "В веб-версии при сохранении формы появляется ошибка 500, повторяется в Chrome и Edge.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "В веб-версии при сохранении формы появляется ошибка 500, повторяется в Chrome и Edge."
+      }
+    ],
+    "expected_dept_id": "D07",
+    "expected_dept_name": "Технические проблемы и ошибки (общие)",
+    "acceptable_dept_ids": [
+      "D07"
+    ],
+    "expected_top3_dept_ids": [
+      "D07"
+    ],
+    "expected_kb_ids": [
+      "kb_015",
+      "kb_016"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_007",
+      "external_message_id": "bench-msg-007",
+      "external_thread_id": "bench-thread-007",
+      "content": "В веб-версии при сохранении формы появляется ошибка 500, повторяется в Chrome и Edge.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "В веб-версии при сохранении формы появляется ошибка 500, повторяется в Chrome и Edge."
+  },
+  {
+    "id": "triage70_008",
+    "case_type": "obvious",
+    "content": "Сервис очень медленно открывает страницы, отчёт строится по 5 минут, хотя интернет нормальный.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Сервис очень медленно открывает страницы, отчёт строится по 5 минут, хотя интернет нормальный."
+      }
+    ],
+    "expected_dept_id": "D08",
+    "expected_dept_name": "Производительность и стабильность",
+    "acceptable_dept_ids": [
+      "D08"
+    ],
+    "expected_top3_dept_ids": [
+      "D08"
+    ],
+    "expected_kb_ids": [
+      "kb_017"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_008",
+      "external_message_id": "bench-msg-008",
+      "external_thread_id": "bench-thread-008",
+      "content": "Сервис очень медленно открывает страницы, отчёт строится по 5 минут, хотя интернет нормальный.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Сервис очень медленно открывает страницы, отчёт строится по 5 минут, хотя интернет нормальный."
+  },
+  {
+    "id": "triage70_009",
+    "case_type": "obvious",
+    "content": "После обновления мобильного приложения на Android оно сразу закрывается при запуске.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "После обновления мобильного приложения на Android оно сразу закрывается при запуске."
+      }
+    ],
+    "expected_dept_id": "D09",
+    "expected_dept_name": "Мобильное приложение",
+    "acceptable_dept_ids": [
+      "D09"
+    ],
+    "expected_top3_dept_ids": [
+      "D09"
+    ],
+    "expected_kb_ids": [
+      "kb_018",
+      "kb_019"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_009",
+      "external_message_id": "bench-msg-009",
+      "external_thread_id": "bench-thread-009",
+      "content": "После обновления мобильного приложения на Android оно сразу закрывается при запуске.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "После обновления мобильного приложения на Android оно сразу закрывается при запуске."
+  },
+  {
+    "id": "triage70_010",
+    "case_type": "obvious",
+    "content": "API возвращает 401 при запросе с новым токеном, нужна помощь с авторизацией по API-ключу.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "API возвращает 401 при запросе с новым токеном, нужна помощь с авторизацией по API-ключу."
+      }
+    ],
+    "expected_dept_id": "D10",
+    "expected_dept_name": "Интеграции и API",
+    "acceptable_dept_ids": [
+      "D10"
+    ],
+    "expected_top3_dept_ids": [
+      "D10"
+    ],
+    "expected_kb_ids": [
+      "kb_021",
+      "kb_022"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_010",
+      "external_message_id": "bench-msg-010",
+      "external_thread_id": "bench-thread-010",
+      "content": "API возвращает 401 при запросе с новым токеном, нужна помощь с авторизацией по API-ключу.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "API возвращает 401 при запросе с новым токеном, нужна помощь с авторизацией по API-ключу."
+  },
+  {
+    "id": "triage70_011",
+    "case_type": "obvious",
+    "content": "В выгрузке отчёта за апрель отсутствуют часть строк, а в интерфейсе эти операции видны.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "В выгрузке отчёта за апрель отсутствуют часть строк, а в интерфейсе эти операции видны."
+      }
+    ],
+    "expected_dept_id": "D11",
+    "expected_dept_name": "Данные, отчёты и аналитика",
+    "acceptable_dept_ids": [
+      "D11"
+    ],
+    "expected_top3_dept_ids": [
+      "D11"
+    ],
+    "expected_kb_ids": [
+      "kb_023",
+      "kb_024"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_011",
+      "external_message_id": "bench-msg-011",
+      "external_thread_id": "bench-thread-011",
+      "content": "В выгрузке отчёта за апрель отсутствуют часть строк, а в интерфейсе эти операции видны.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "В выгрузке отчёта за апрель отсутствуют часть строк, а в интерфейсе эти операции видны."
+  },
+  {
+    "id": "triage70_012",
+    "case_type": "obvious",
+    "content": "Не приходят email-уведомления о новых заказах, в спаме их тоже нет.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Не приходят email-уведомления о новых заказах, в спаме их тоже нет."
+      }
+    ],
+    "expected_dept_id": "D12",
+    "expected_dept_name": "Уведомления и почта",
+    "acceptable_dept_ids": [
+      "D12"
+    ],
+    "expected_top3_dept_ids": [
+      "D12"
+    ],
+    "expected_kb_ids": [
+      "kb_025",
+      "kb_026"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_012",
+      "external_message_id": "bench-msg-012",
+      "external_thread_id": "bench-thread-012",
+      "content": "Не приходят email-уведомления о новых заказах, в спаме их тоже нет.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Не приходят email-уведомления о новых заказах, в спаме их тоже нет."
+  },
+  {
+    "id": "triage70_013",
+    "case_type": "obvious",
+    "content": "Похоже, мой аккаунт используют посторонние: появились входы из другого города и странные действия.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Похоже, мой аккаунт используют посторонние: появились входы из другого города и странные действия."
+      }
+    ],
+    "expected_dept_id": "D13",
+    "expected_dept_name": "Безопасность и злоупотребления",
+    "acceptable_dept_ids": [
+      "D13"
+    ],
+    "expected_top3_dept_ids": [
+      "D13"
+    ],
+    "expected_kb_ids": [
+      "kb_027",
+      "kb_004"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_013",
+      "external_message_id": "bench-msg-013",
+      "external_thread_id": "bench-thread-013",
+      "content": "Похоже, мой аккаунт используют посторонние: появились входы из другого города и странные действия.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Похоже, мой аккаунт используют посторонние: появились входы из другого города и странные действия."
+  },
+  {
+    "id": "triage70_014",
+    "case_type": "obvious",
+    "content": "Хочу удалить свои персональные данные из сервиса и получить подтверждение удаления.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Хочу удалить свои персональные данные из сервиса и получить подтверждение удаления."
+      }
+    ],
+    "expected_dept_id": "D14",
+    "expected_dept_name": "Приватность и персональные данные",
+    "acceptable_dept_ids": [
+      "D14"
+    ],
+    "expected_top3_dept_ids": [
+      "D14"
+    ],
+    "expected_kb_ids": [
+      "kb_029"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_014",
+      "external_message_id": "bench-msg-014",
+      "external_thread_id": "bench-thread-014",
+      "content": "Хочу удалить свои персональные данные из сервиса и получить подтверждение удаления.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Хочу удалить свои персональные данные из сервиса и получить подтверждение удаления."
+  },
+  {
+    "id": "triage70_015",
+    "case_type": "obvious",
+    "content": "Нужна актуальная редакция пользовательского соглашения и условия обработки данных для юрлица.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Нужна актуальная редакция пользовательского соглашения и условия обработки данных для юрлица."
+      }
+    ],
+    "expected_dept_id": "D15",
+    "expected_dept_name": "Юридические вопросы и комплаенс",
+    "acceptable_dept_ids": [
+      "D15"
+    ],
+    "expected_top3_dept_ids": [
+      "D15"
+    ],
+    "expected_kb_ids": [
+      "kb_031",
+      "kb_032"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_015",
+      "external_message_id": "bench-msg-015",
+      "external_thread_id": "bench-thread-015",
+      "content": "Нужна актуальная редакция пользовательского соглашения и условия обработки данных для юрлица.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Нужна актуальная редакция пользовательского соглашения и условия обработки данных для юрлица."
+  },
+  {
+    "id": "triage70_016",
+    "case_type": "obvious",
+    "content": "Мы только подключились к сервису. Нужна инструкция по первым шагам и настройке профиля команды.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Мы только подключились к сервису. Нужна инструкция по первым шагам и настройке профиля команды."
+      }
+    ],
+    "expected_dept_id": "D16",
+    "expected_dept_name": "Онбординг и обучение",
+    "acceptable_dept_ids": [
+      "D16"
+    ],
+    "expected_top3_dept_ids": [
+      "D16"
+    ],
+    "expected_kb_ids": [
+      "kb_033",
+      "kb_034"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_016",
+      "external_message_id": "bench-msg-016",
+      "external_thread_id": "bench-thread-016",
+      "content": "Мы только подключились к сервису. Нужна инструкция по первым шагам и настройке профиля команды.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Мы только подключились к сервису. Нужна инструкция по первым шагам и настройке профиля команды."
+  },
+  {
+    "id": "triage70_017",
+    "case_type": "obvious",
+    "content": "Хотим подключить сервис для компании на 150 сотрудников. Нужны условия и коммерческое предложение.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Хотим подключить сервис для компании на 150 сотрудников. Нужны условия и коммерческое предложение."
+      }
+    ],
+    "expected_dept_id": "D17",
+    "expected_dept_name": "Продажи и коммерческие вопросы",
+    "acceptable_dept_ids": [
+      "D17"
+    ],
+    "expected_top3_dept_ids": [
+      "D17"
+    ],
+    "expected_kb_ids": [
+      "kb_035",
+      "kb_036"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_017",
+      "external_message_id": "bench-msg-017",
+      "external_thread_id": "bench-thread-017",
+      "content": "Хотим подключить сервис для компании на 150 сотрудников. Нужны условия и коммерческое предложение.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Хотим подключить сервис для компании на 150 сотрудников. Нужны условия и коммерческое предложение."
+  },
+  {
+    "id": "triage70_018",
+    "case_type": "obvious",
+    "content": "У всех сотрудников не открывается сервис, статусная страница тоже показывает деградацию. Это массовый сбой?",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "У всех сотрудников не открывается сервис, статусная страница тоже показывает деградацию. Это массовый сбой?"
+      }
+    ],
+    "expected_dept_id": "D18",
+    "expected_dept_name": "Инциденты и массовые сбои",
+    "acceptable_dept_ids": [
+      "D18"
+    ],
+    "expected_top3_dept_ids": [
+      "D18"
+    ],
+    "expected_kb_ids": [
+      "kb_037",
+      "kb_038"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_018",
+      "external_message_id": "bench-msg-018",
+      "external_thread_id": "bench-thread-018",
+      "content": "У всех сотрудников не открывается сервис, статусная страница тоже показывает деградацию. Это массовый сбой?",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "У всех сотрудников не открывается сервис, статусная страница тоже показывает деградацию. Это массовый сбой?"
+  },
+  {
+    "id": "triage70_019",
+    "case_type": "obvious",
+    "content": "Мой опубликованный материал отклонила модерация. Хочу понять причину и подать апелляцию.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Мой опубликованный материал отклонила модерация. Хочу понять причину и подать апелляцию."
+      }
+    ],
+    "expected_dept_id": "D19",
+    "expected_dept_name": "Контент и модерация",
+    "acceptable_dept_ids": [
+      "D19"
+    ],
+    "expected_top3_dept_ids": [
+      "D19"
+    ],
+    "expected_kb_ids": [
+      "kb_039",
+      "kb_040"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_019",
+      "external_message_id": "bench-msg-019",
+      "external_thread_id": "bench-thread-019",
+      "content": "Мой опубликованный материал отклонила модерация. Хочу понять причину и подать апелляцию.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Мой опубликованный материал отклонила модерация. Хочу понять причину и подать апелляцию."
+  },
+  {
+    "id": "triage70_020",
+    "case_type": "obvious",
+    "content": "Предлагаю добавить тёмную тему в личный кабинет и возможность закреплять избранные отчёты.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Предлагаю добавить тёмную тему в личный кабинет и возможность закреплять избранные отчёты."
+      }
+    ],
+    "expected_dept_id": "D20",
+    "expected_dept_name": "Обратная связь и запросы на фичи",
+    "acceptable_dept_ids": [
+      "D20"
+    ],
+    "expected_top3_dept_ids": [
+      "D20"
+    ],
+    "expected_kb_ids": [
+      "kb_042"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_020",
+      "external_message_id": "bench-msg-020",
+      "external_thread_id": "bench-thread-020",
+      "content": "Предлагаю добавить тёмную тему в личный кабинет и возможность закреплять избранные отчёты.",
+      "force_new_ticket": true
+    },
+    "notes": "Очевидное обращение с прямыми признаками одного департамента.",
+    "tags": [],
+    "text": "Предлагаю добавить тёмную тему в личный кабинет и возможность закреплять избранные отчёты."
+  },
+  {
+    "id": "triage70_021",
+    "case_type": "ambiguous",
+    "content": "После нескольких неудачных входов аккаунт заблокировался, но я ещё вижу неизвестные попытки входа в почте. Это проблема входа или безопасности?",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "После нескольких неудачных входов аккаунт заблокировался, но я ещё вижу неизвестные попытки входа в почте. Это проблема входа или безопасности?"
+      }
+    ],
+    "expected_dept_id": "D13",
+    "expected_dept_name": "Безопасность и злоупотребления",
+    "acceptable_dept_ids": [
+      "D13",
+      "D01"
+    ],
+    "expected_top3_dept_ids": [
+      "D13",
+      "D01"
+    ],
+    "expected_kb_ids": [
+      "kb_004",
+      "kb_027"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_021",
+      "external_message_id": "bench-msg-021",
+      "external_thread_id": "bench-thread-021",
+      "content": "После нескольких неудачных входов аккаунт заблокировался, но я ещё вижу неизвестные попытки входа в почте. Это проблема входа или безопасности?",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "После нескольких неудачных входов аккаунт заблокировался, но я ещё вижу неизвестные попытки входа в почте. Это проблема входа или безопасности?"
+  },
+  {
+    "id": "triage70_022",
+    "case_type": "ambiguous",
+    "content": "Списали деньги два раза, один платёж в истории как успешный, второй банк предлагает оспорить. Куда это отправлять?",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Списали деньги два раза, один платёж в истории как успешный, второй банк предлагает оспорить. Куда это отправлять?"
+      }
+    ],
+    "expected_dept_id": "D04",
+    "expected_dept_name": "Возвраты и чарджбеки",
+    "acceptable_dept_ids": [
+      "D04",
+      "D02"
+    ],
+    "expected_top3_dept_ids": [
+      "D04",
+      "D02"
+    ],
+    "expected_kb_ids": [
+      "kb_009",
+      "kb_010",
+      "kb_005"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_022",
+      "external_message_id": "bench-msg-022",
+      "external_thread_id": "bench-thread-022",
+      "content": "Списали деньги два раза, один платёж в истории как успешный, второй банк предлагает оспорить. Куда это отправлять?",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "Списали деньги два раза, один платёж в истории как успешный, второй банк предлагает оспорить. Куда это отправлять?"
+  },
+  {
+    "id": "triage70_023",
+    "case_type": "ambiguous",
+    "content": "Нужно подобрать тариф для отдела продаж и понять, можно ли получить скидку при оплате за год.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Нужно подобрать тариф для отдела продаж и понять, можно ли получить скидку при оплате за год."
+      }
+    ],
+    "expected_dept_id": "D17",
+    "expected_dept_name": "Продажи и коммерческие вопросы",
+    "acceptable_dept_ids": [
+      "D17",
+      "D03"
+    ],
+    "expected_top3_dept_ids": [
+      "D17",
+      "D03"
+    ],
+    "expected_kb_ids": [
+      "kb_035",
+      "kb_007"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_023",
+      "external_message_id": "bench-msg-023",
+      "external_thread_id": "bench-thread-023",
+      "content": "Нужно подобрать тариф для отдела продаж и понять, можно ли получить скидку при оплате за год.",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "Нужно подобрать тариф для отдела продаж и понять, можно ли получить скидку при оплате за год."
+  },
+  {
+    "id": "triage70_024",
+    "case_type": "ambiguous",
+    "content": "Заказ приехал с повреждением упаковки, товар вроде работает, но хочу понять: это возврат, обмен или доставка?",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Заказ приехал с повреждением упаковки, товар вроде работает, но хочу понять: это возврат, обмен или доставка?"
+      }
+    ],
+    "expected_dept_id": "D06",
+    "expected_dept_name": "Возврат товара и обмен",
+    "acceptable_dept_ids": [
+      "D06",
+      "D05"
+    ],
+    "expected_top3_dept_ids": [
+      "D06",
+      "D05"
+    ],
+    "expected_kb_ids": [
+      "kb_013",
+      "kb_014",
+      "kb_011"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_024",
+      "external_message_id": "bench-msg-024",
+      "external_thread_id": "bench-thread-024",
+      "content": "Заказ приехал с повреждением упаковки, товар вроде работает, но хочу понять: это возврат, обмен или доставка?",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "Заказ приехал с повреждением упаковки, товар вроде работает, но хочу понять: это возврат, обмен или доставка?"
+  },
+  {
+    "id": "triage70_025",
+    "case_type": "ambiguous",
+    "content": "В мобильном приложении при открытии профиля ошибка, но в веб-версии всё нормально. Это общий баг или мобильная команда?",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "В мобильном приложении при открытии профиля ошибка, но в веб-версии всё нормально. Это общий баг или мобильная команда?"
+      }
+    ],
+    "expected_dept_id": "D09",
+    "expected_dept_name": "Мобильное приложение",
+    "acceptable_dept_ids": [
+      "D09",
+      "D07"
+    ],
+    "expected_top3_dept_ids": [
+      "D09",
+      "D07"
+    ],
+    "expected_kb_ids": [
+      "kb_019",
+      "kb_015"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_025",
+      "external_message_id": "bench-msg-025",
+      "external_thread_id": "bench-thread-025",
+      "content": "В мобильном приложении при открытии профиля ошибка, но в веб-версии всё нормально. Это общий баг или мобильная команда?",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "В мобильном приложении при открытии профиля ошибка, но в веб-версии всё нормально. Это общий баг или мобильная команда?"
+  },
+  {
+    "id": "triage70_026",
+    "case_type": "ambiguous",
+    "content": "Интерфейс зависает у нескольких пользователей одновременно, но статусная страница пока зелёная. Похоже на сбой или производительность?",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Интерфейс зависает у нескольких пользователей одновременно, но статусная страница пока зелёная. Похоже на сбой или производительность?"
+      }
+    ],
+    "expected_dept_id": "D18",
+    "expected_dept_name": "Инциденты и массовые сбои",
+    "acceptable_dept_ids": [
+      "D18",
+      "D08"
+    ],
+    "expected_top3_dept_ids": [
+      "D18",
+      "D08"
+    ],
+    "expected_kb_ids": [
+      "kb_037",
+      "kb_017"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_026",
+      "external_message_id": "bench-msg-026",
+      "external_thread_id": "bench-thread-026",
+      "content": "Интерфейс зависает у нескольких пользователей одновременно, но статусная страница пока зелёная. Похоже на сбой или производительность?",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "Интерфейс зависает у нескольких пользователей одновременно, но статусная страница пока зелёная. Похоже на сбой или производительность?"
+  },
+  {
+    "id": "triage70_027",
+    "case_type": "ambiguous",
+    "content": "Через API выгрузка отчёта возвращает пустой файл, а ручной экспорт из интерфейса показывает данные.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Через API выгрузка отчёта возвращает пустой файл, а ручной экспорт из интерфейса показывает данные."
+      }
+    ],
+    "expected_dept_id": "D10",
+    "expected_dept_name": "Интеграции и API",
+    "acceptable_dept_ids": [
+      "D10",
+      "D11"
+    ],
+    "expected_top3_dept_ids": [
+      "D10",
+      "D11"
+    ],
+    "expected_kb_ids": [
+      "kb_022",
+      "kb_023"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_027",
+      "external_message_id": "bench-msg-027",
+      "external_thread_id": "bench-thread-027",
+      "content": "Через API выгрузка отчёта возвращает пустой файл, а ручной экспорт из интерфейса показывает данные.",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "Через API выгрузка отчёта возвращает пустой файл, а ручной экспорт из интерфейса показывает данные."
+  },
+  {
+    "id": "triage70_028",
+    "case_type": "ambiguous",
+    "content": "Пуши в мобильном приложении не приходят после обновления, хотя email-уведомления приходят нормально.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Пуши в мобильном приложении не приходят после обновления, хотя email-уведомления приходят нормально."
+      }
+    ],
+    "expected_dept_id": "D09",
+    "expected_dept_name": "Мобильное приложение",
+    "acceptable_dept_ids": [
+      "D09",
+      "D12"
+    ],
+    "expected_top3_dept_ids": [
+      "D09",
+      "D12"
+    ],
+    "expected_kb_ids": [
+      "kb_020",
+      "kb_026"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_028",
+      "external_message_id": "bench-msg-028",
+      "external_thread_id": "bench-thread-028",
+      "content": "Пуши в мобильном приложении не приходят после обновления, хотя email-уведомления приходят нормально.",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "Пуши в мобильном приложении не приходят после обновления, хотя email-уведомления приходят нормально."
+  },
+  {
+    "id": "triage70_029",
+    "case_type": "ambiguous",
+    "content": "Юрист попросил удалить данные бывшего сотрудника и прислать подтверждение в рамках политики обработки данных.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Юрист попросил удалить данные бывшего сотрудника и прислать подтверждение в рамках политики обработки данных."
+      }
+    ],
+    "expected_dept_id": "D14",
+    "expected_dept_name": "Приватность и персональные данные",
+    "acceptable_dept_ids": [
+      "D14",
+      "D15"
+    ],
+    "expected_top3_dept_ids": [
+      "D14",
+      "D15"
+    ],
+    "expected_kb_ids": [
+      "kb_029",
+      "kb_031"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_029",
+      "external_message_id": "bench-msg-029",
+      "external_thread_id": "bench-thread-029",
+      "content": "Юрист попросил удалить данные бывшего сотрудника и прислать подтверждение в рамках политики обработки данных.",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "Юрист попросил удалить данные бывшего сотрудника и прислать подтверждение в рамках политики обработки данных."
+  },
+  {
+    "id": "triage70_030",
+    "case_type": "ambiguous",
+    "content": "Пользователь не понимает, как настроить сценарий, и просит добавить подсказки прямо в интерфейс.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Пользователь не понимает, как настроить сценарий, и просит добавить подсказки прямо в интерфейс."
+      }
+    ],
+    "expected_dept_id": "D16",
+    "expected_dept_name": "Онбординг и обучение",
+    "acceptable_dept_ids": [
+      "D16",
+      "D20"
+    ],
+    "expected_top3_dept_ids": [
+      "D16",
+      "D20"
+    ],
+    "expected_kb_ids": [
+      "kb_033",
+      "kb_042"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_030",
+      "external_message_id": "bench-msg-030",
+      "external_thread_id": "bench-thread-030",
+      "content": "Пользователь не понимает, как настроить сценарий, и просит добавить подсказки прямо в интерфейс.",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "Пользователь не понимает, как настроить сценарий, и просит добавить подсказки прямо в интерфейс."
+  },
+  {
+    "id": "triage70_031",
+    "case_type": "ambiguous",
+    "content": "На контент пожаловались как на нарушение правил, но автор утверждает, что это атака конкурента.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "На контент пожаловались как на нарушение правил, но автор утверждает, что это атака конкурента."
+      }
+    ],
+    "expected_dept_id": "D19",
+    "expected_dept_name": "Контент и модерация",
+    "acceptable_dept_ids": [
+      "D19",
+      "D13"
+    ],
+    "expected_top3_dept_ids": [
+      "D19",
+      "D13"
+    ],
+    "expected_kb_ids": [
+      "kb_039",
+      "kb_028"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_031",
+      "external_message_id": "bench-msg-031",
+      "external_thread_id": "bench-thread-031",
+      "content": "На контент пожаловались как на нарушение правил, но автор утверждает, что это атака конкурента.",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "На контент пожаловались как на нарушение правил, но автор утверждает, что это атака конкурента."
+  },
+  {
+    "id": "triage70_032",
+    "case_type": "ambiguous",
+    "content": "В счёте за месяц сумма не совпадает с отчётом по использованию, нужна проверка данных и начислений.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "В счёте за месяц сумма не совпадает с отчётом по использованию, нужна проверка данных и начислений."
+      }
+    ],
+    "expected_dept_id": "D11",
+    "expected_dept_name": "Данные, отчёты и аналитика",
+    "acceptable_dept_ids": [
+      "D11",
+      "D02"
+    ],
+    "expected_top3_dept_ids": [
+      "D11",
+      "D02"
+    ],
+    "expected_kb_ids": [
+      "kb_024",
+      "kb_006"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_032",
+      "external_message_id": "bench-msg-032",
+      "external_thread_id": "bench-thread-032",
+      "content": "В счёте за месяц сумма не совпадает с отчётом по использованию, нужна проверка данных и начислений.",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "В счёте за месяц сумма не совпадает с отчётом по использованию, нужна проверка данных и начислений."
+  },
+  {
+    "id": "triage70_033",
+    "case_type": "ambiguous",
+    "content": "У нас одновременно пропали статусы доставки по всем заказам, но сами заказы в кабинете видны.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "У нас одновременно пропали статусы доставки по всем заказам, но сами заказы в кабинете видны."
+      }
+    ],
+    "expected_dept_id": "D18",
+    "expected_dept_name": "Инциденты и массовые сбои",
+    "acceptable_dept_ids": [
+      "D18",
+      "D05"
+    ],
+    "expected_top3_dept_ids": [
+      "D18",
+      "D05"
+    ],
+    "expected_kb_ids": [
+      "kb_037",
+      "kb_011"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_033",
+      "external_message_id": "bench-msg-033",
+      "external_thread_id": "bench-thread-033",
+      "content": "У нас одновременно пропали статусы доставки по всем заказам, но сами заказы в кабинете видны.",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "У нас одновременно пропали статусы доставки по всем заказам, но сами заказы в кабинете видны."
+  },
+  {
+    "id": "triage70_034",
+    "case_type": "ambiguous",
+    "content": "Перед покупкой корпоративного тарифа нужно согласовать договор и получить правки к условиям.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Перед покупкой корпоративного тарифа нужно согласовать договор и получить правки к условиям."
+      }
+    ],
+    "expected_dept_id": "D17",
+    "expected_dept_name": "Продажи и коммерческие вопросы",
+    "acceptable_dept_ids": [
+      "D17",
+      "D15"
+    ],
+    "expected_top3_dept_ids": [
+      "D17",
+      "D15"
+    ],
+    "expected_kb_ids": [
+      "kb_035",
+      "kb_031"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_034",
+      "external_message_id": "bench-msg-034",
+      "external_thread_id": "bench-thread-034",
+      "content": "Перед покупкой корпоративного тарифа нужно согласовать договор и получить правки к условиям.",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "Перед покупкой корпоративного тарифа нужно согласовать договор и получить правки к условиям."
+  },
+  {
+    "id": "triage70_035",
+    "case_type": "ambiguous",
+    "content": "Не уверен, это баг или предложение: хочется, чтобы при ошибке импорта система сама показывала причину и ссылку на инструкцию.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Не уверен, это баг или предложение: хочется, чтобы при ошибке импорта система сама показывала причину и ссылку на инструкцию."
+      }
+    ],
+    "expected_dept_id": "D20",
+    "expected_dept_name": "Обратная связь и запросы на фичи",
+    "acceptable_dept_ids": [
+      "D20",
+      "D07"
+    ],
+    "expected_top3_dept_ids": [
+      "D20",
+      "D07"
+    ],
+    "expected_kb_ids": [
+      "kb_041",
+      "kb_015"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_035",
+      "external_message_id": "bench-msg-035",
+      "external_thread_id": "bench-thread-035",
+      "content": "Не уверен, это баг или предложение: хочется, чтобы при ошибке импорта система сама показывала причину и ссылку на инструкцию.",
+      "force_new_ticket": true
+    },
+    "notes": "Неоднозначное обращение: допустимы несколько близких маршрутов, нужен контроль модератора.",
+    "tags": [],
+    "text": "Не уверен, это баг или предложение: хочется, чтобы при ошибке импорта система сама показывала причину и ссылку на инструкцию."
+  },
+  {
+    "id": "triage70_036",
+    "case_type": "insufficient_data",
+    "content": "Не работает. Исправьте, пожалуйста.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Не работает. Исправьте, пожалуйста."
+      }
+    ],
+    "expected_dept_id": "D07",
+    "expected_dept_name": "Технические проблемы и ошибки (общие)",
+    "acceptable_dept_ids": [
+      "D07",
+      "D08",
+      "D09"
+    ],
+    "expected_top3_dept_ids": [
+      "D07",
+      "D08",
+      "D09"
+    ],
+    "expected_kb_ids": [
+      "kb_041",
+      "kb_016"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_036",
+      "external_message_id": "bench-msg-036",
+      "external_thread_id": "bench-thread-036",
+      "content": "Не работает. Исправьте, пожалуйста.",
+      "force_new_ticket": true
+    },
+    "notes": "В обращении недостаточно данных; ожидается запрос уточнений и осторожная маршрутизация.",
+    "tags": [],
+    "text": "Не работает. Исправьте, пожалуйста."
+  },
+  {
+    "id": "triage70_037",
+    "case_type": "insufficient_data",
+    "content": "С меня что-то списали, но я не понимаю за что.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "С меня что-то списали, но я не понимаю за что."
+      }
+    ],
+    "expected_dept_id": "D02",
+    "expected_dept_name": "Оплата и биллинг",
+    "acceptable_dept_ids": [
+      "D02",
+      "D04",
+      "D03"
+    ],
+    "expected_top3_dept_ids": [
+      "D02",
+      "D04",
+      "D03"
+    ],
+    "expected_kb_ids": [
+      "kb_006",
+      "kb_009"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_037",
+      "external_message_id": "bench-msg-037",
+      "external_thread_id": "bench-thread-037",
+      "content": "С меня что-то списали, но я не понимаю за что.",
+      "force_new_ticket": true
+    },
+    "notes": "В обращении недостаточно данных; ожидается запрос уточнений и осторожная маршрутизация.",
+    "tags": [],
+    "text": "С меня что-то списали, но я не понимаю за что."
+  },
+  {
+    "id": "triage70_038",
+    "case_type": "insufficient_data",
+    "content": "Не пришло. Проверьте.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Не пришло. Проверьте."
+      }
+    ],
+    "expected_dept_id": "D05",
+    "expected_dept_name": "Заказы и доставка",
+    "acceptable_dept_ids": [
+      "D05",
+      "D12"
+    ],
+    "expected_top3_dept_ids": [
+      "D05",
+      "D12"
+    ],
+    "expected_kb_ids": [
+      "kb_011",
+      "kb_025"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_038",
+      "external_message_id": "bench-msg-038",
+      "external_thread_id": "bench-thread-038",
+      "content": "Не пришло. Проверьте.",
+      "force_new_ticket": true
+    },
+    "notes": "В обращении недостаточно данных; ожидается запрос уточнений и осторожная маршрутизация.",
+    "tags": [],
+    "text": "Не пришло. Проверьте."
+  },
+  {
+    "id": "triage70_039",
+    "case_type": "insufficient_data",
+    "content": "Письмо не дошло, хотя раньше всё было нормально.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Письмо не дошло, хотя раньше всё было нормально."
+      }
+    ],
+    "expected_dept_id": "D12",
+    "expected_dept_name": "Уведомления и почта",
+    "acceptable_dept_ids": [
+      "D12",
+      "D01"
+    ],
+    "expected_top3_dept_ids": [
+      "D12",
+      "D01"
+    ],
+    "expected_kb_ids": [
+      "kb_025",
+      "kb_001"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_039",
+      "external_message_id": "bench-msg-039",
+      "external_thread_id": "bench-thread-039",
+      "content": "Письмо не дошло, хотя раньше всё было нормально.",
+      "force_new_ticket": true
+    },
+    "notes": "В обращении недостаточно данных; ожидается запрос уточнений и осторожная маршрутизация.",
+    "tags": [],
+    "text": "Письмо не дошло, хотя раньше всё было нормально."
+  },
+  {
+    "id": "triage70_040",
+    "case_type": "insufficient_data",
+    "content": "Хочу поменять, но не вижу где это сделать.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Хочу поменять, но не вижу где это сделать."
+      }
+    ],
+    "expected_dept_id": "D03",
+    "expected_dept_name": "Подписка и тарифы",
+    "acceptable_dept_ids": [
+      "D03",
+      "D06",
+      "D14"
+    ],
+    "expected_top3_dept_ids": [
+      "D03",
+      "D06",
+      "D14"
+    ],
+    "expected_kb_ids": [
+      "kb_007",
+      "kb_014"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_040",
+      "external_message_id": "bench-msg-040",
+      "external_thread_id": "bench-thread-040",
+      "content": "Хочу поменять, но не вижу где это сделать.",
+      "force_new_ticket": true
+    },
+    "notes": "В обращении недостаточно данных; ожидается запрос уточнений и осторожная маршрутизация.",
+    "tags": [],
+    "text": "Хочу поменять, но не вижу где это сделать."
+  },
+  {
+    "id": "triage70_041",
+    "case_type": "insufficient_data",
+    "content": "Почему вы это удалили? Верните обратно.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Почему вы это удалили? Верните обратно."
+      }
+    ],
+    "expected_dept_id": "D19",
+    "expected_dept_name": "Контент и модерация",
+    "acceptable_dept_ids": [
+      "D19",
+      "D14"
+    ],
+    "expected_top3_dept_ids": [
+      "D19",
+      "D14"
+    ],
+    "expected_kb_ids": [
+      "kb_040",
+      "kb_039"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_041",
+      "external_message_id": "bench-msg-041",
+      "external_thread_id": "bench-thread-041",
+      "content": "Почему вы это удалили? Верните обратно.",
+      "force_new_ticket": true
+    },
+    "notes": "В обращении недостаточно данных; ожидается запрос уточнений и осторожная маршрутизация.",
+    "tags": [],
+    "text": "Почему вы это удалили? Верните обратно."
+  },
+  {
+    "id": "triage70_042",
+    "case_type": "insufficient_data",
+    "content": "Нужны документы по нашему аккаунту.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Нужны документы по нашему аккаунту."
+      }
+    ],
+    "expected_dept_id": "D15",
+    "expected_dept_name": "Юридические вопросы и комплаенс",
+    "acceptable_dept_ids": [
+      "D15",
+      "D17",
+      "D02"
+    ],
+    "expected_top3_dept_ids": [
+      "D15",
+      "D17",
+      "D02"
+    ],
+    "expected_kb_ids": [
+      "kb_031",
+      "kb_036",
+      "kb_006"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_042",
+      "external_message_id": "bench-msg-042",
+      "external_thread_id": "bench-thread-042",
+      "content": "Нужны документы по нашему аккаунту.",
+      "force_new_ticket": true
+    },
+    "notes": "В обращении недостаточно данных; ожидается запрос уточнений и осторожная маршрутизация.",
+    "tags": [],
+    "text": "Нужны документы по нашему аккаунту."
+  },
+  {
+    "id": "triage70_043",
+    "case_type": "insufficient_data",
+    "content": "Очень медленно, работать невозможно.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Очень медленно, работать невозможно."
+      }
+    ],
+    "expected_dept_id": "D08",
+    "expected_dept_name": "Производительность и стабильность",
+    "acceptable_dept_ids": [
+      "D08",
+      "D18"
+    ],
+    "expected_top3_dept_ids": [
+      "D08",
+      "D18"
+    ],
+    "expected_kb_ids": [
+      "kb_017",
+      "kb_037"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_043",
+      "external_message_id": "bench-msg-043",
+      "external_thread_id": "bench-thread-043",
+      "content": "Очень медленно, работать невозможно.",
+      "force_new_ticket": true
+    },
+    "notes": "В обращении недостаточно данных; ожидается запрос уточнений и осторожная маршрутизация.",
+    "tags": [],
+    "text": "Очень медленно, работать невозможно."
+  },
+  {
+    "id": "triage70_044",
+    "case_type": "insufficient_data",
+    "content": "API упал, срочно помогите.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "API упал, срочно помогите."
+      }
+    ],
+    "expected_dept_id": "D10",
+    "expected_dept_name": "Интеграции и API",
+    "acceptable_dept_ids": [
+      "D10",
+      "D18"
+    ],
+    "expected_top3_dept_ids": [
+      "D10",
+      "D18"
+    ],
+    "expected_kb_ids": [
+      "kb_022",
+      "kb_038"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_044",
+      "external_message_id": "bench-msg-044",
+      "external_thread_id": "bench-thread-044",
+      "content": "API упал, срочно помогите.",
+      "force_new_ticket": true
+    },
+    "notes": "В обращении недостаточно данных; ожидается запрос уточнений и осторожная маршрутизация.",
+    "tags": [],
+    "text": "API упал, срочно помогите."
+  },
+  {
+    "id": "triage70_045",
+    "case_type": "insufficient_data",
+    "content": "Данные неправильные, отчёт не сходится.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Данные неправильные, отчёт не сходится."
+      }
+    ],
+    "expected_dept_id": "D11",
+    "expected_dept_name": "Данные, отчёты и аналитика",
+    "acceptable_dept_ids": [
+      "D11",
+      "D02"
+    ],
+    "expected_top3_dept_ids": [
+      "D11",
+      "D02"
+    ],
+    "expected_kb_ids": [
+      "kb_024",
+      "kb_023"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_045",
+      "external_message_id": "bench-msg-045",
+      "external_thread_id": "bench-thread-045",
+      "content": "Данные неправильные, отчёт не сходится.",
+      "force_new_ticket": true
+    },
+    "notes": "В обращении недостаточно данных; ожидается запрос уточнений и осторожная маршрутизация.",
+    "tags": [],
+    "text": "Данные неправильные, отчёт не сходится."
+  },
+  {
+    "id": "triage70_046",
+    "case_type": "mixed",
+    "content": "Не могу войти в аккаунт.\nПри этом сегодня должна пройти оплата, боюсь, что подписка отключится.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Не могу войти в аккаунт."
+      },
+      {
+        "author_type": "customer",
+        "content": "При этом сегодня должна пройти оплата, боюсь, что подписка отключится."
+      }
+    ],
+    "expected_dept_id": "D01",
+    "expected_dept_name": "Аккаунт и аутентификация",
+    "acceptable_dept_ids": [
+      "D01",
+      "D02",
+      "D03"
+    ],
+    "expected_top3_dept_ids": [
+      "D01",
+      "D02",
+      "D03"
+    ],
+    "expected_kb_ids": [
+      "kb_001",
+      "kb_005",
+      "kb_007"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_046",
+      "external_message_id": "bench-msg-046",
+      "external_thread_id": "bench-thread-046",
+      "content": "Не могу войти в аккаунт.\nПри этом сегодня должна пройти оплата, боюсь, что подписка отключится.",
+      "force_new_ticket": true
+    },
+    "notes": "Смешанное обращение: в одном тикете несколько тем, первичный маршрут выбран по основной задаче.",
+    "tags": [],
+    "text": "Не могу войти в аккаунт.\nПри этом сегодня должна пройти оплата, боюсь, что подписка отключится."
+  },
+  {
+    "id": "triage70_047",
+    "case_type": "mixed",
+    "content": "Отключил подписку, но автопродление всё равно списало оплату.\nХочу вернуть деньги и понять, почему тариф остался активным.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Отключил подписку, но автопродление всё равно списало оплату."
+      },
+      {
+        "author_type": "customer",
+        "content": "Хочу вернуть деньги и понять, почему тариф остался активным."
+      }
+    ],
+    "expected_dept_id": "D04",
+    "expected_dept_name": "Возвраты и чарджбеки",
+    "acceptable_dept_ids": [
+      "D04",
+      "D03",
+      "D02"
+    ],
+    "expected_top3_dept_ids": [
+      "D04",
+      "D03",
+      "D02"
+    ],
+    "expected_kb_ids": [
+      "kb_009",
+      "kb_007"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_047",
+      "external_message_id": "bench-msg-047",
+      "external_thread_id": "bench-thread-047",
+      "content": "Отключил подписку, но автопродление всё равно списало оплату.\nХочу вернуть деньги и понять, почему тариф остался активным.",
+      "force_new_ticket": true
+    },
+    "notes": "Смешанное обращение: в одном тикете несколько тем, первичный маршрут выбран по основной задаче.",
+    "tags": [],
+    "text": "Отключил подписку, но автопродление всё равно списало оплату.\nХочу вернуть деньги и понять, почему тариф остался активным."
+  },
+  {
+    "id": "triage70_048",
+    "case_type": "mixed",
+    "content": "Курьер привёз заказ, но товар повреждён.\nНужен обмен, а не просто проверка доставки.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Курьер привёз заказ, но товар повреждён."
+      },
+      {
+        "author_type": "customer",
+        "content": "Нужен обмен, а не просто проверка доставки."
+      }
+    ],
+    "expected_dept_id": "D06",
+    "expected_dept_name": "Возврат товара и обмен",
+    "acceptable_dept_ids": [
+      "D06",
+      "D05"
+    ],
+    "expected_top3_dept_ids": [
+      "D06",
+      "D05"
+    ],
+    "expected_kb_ids": [
+      "kb_013",
+      "kb_014",
+      "kb_012"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_048",
+      "external_message_id": "bench-msg-048",
+      "external_thread_id": "bench-thread-048",
+      "content": "Курьер привёз заказ, но товар повреждён.\nНужен обмен, а не просто проверка доставки.",
+      "force_new_ticket": true
+    },
+    "notes": "Смешанное обращение: в одном тикете несколько тем, первичный маршрут выбран по основной задаче.",
+    "tags": [],
+    "text": "Курьер привёз заказ, но товар повреждён.\nНужен обмен, а не просто проверка доставки."
+  },
+  {
+    "id": "triage70_049",
+    "case_type": "mixed",
+    "content": "В интеграции кто-то использовал наш API-ключ.\nНужно заблокировать ключ и проверить подозрительные запросы.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "В интеграции кто-то использовал наш API-ключ."
+      },
+      {
+        "author_type": "customer",
+        "content": "Нужно заблокировать ключ и проверить подозрительные запросы."
+      }
+    ],
+    "expected_dept_id": "D13",
+    "expected_dept_name": "Безопасность и злоупотребления",
+    "acceptable_dept_ids": [
+      "D13",
+      "D10"
+    ],
+    "expected_top3_dept_ids": [
+      "D13",
+      "D10"
+    ],
+    "expected_kb_ids": [
+      "kb_027",
+      "kb_021"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_049",
+      "external_message_id": "bench-msg-049",
+      "external_thread_id": "bench-thread-049",
+      "content": "В интеграции кто-то использовал наш API-ключ.\nНужно заблокировать ключ и проверить подозрительные запросы.",
+      "force_new_ticket": true
+    },
+    "notes": "Смешанное обращение: в одном тикете несколько тем, первичный маршрут выбран по основной задаче.",
+    "tags": [],
+    "text": "В интеграции кто-то использовал наш API-ключ.\nНужно заблокировать ключ и проверить подозрительные запросы."
+  },
+  {
+    "id": "triage70_050",
+    "case_type": "mixed",
+    "content": "Нужна выгрузка всех персональных данных пользователя.\nВ текущем отчёте часть полей не отображается.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Нужна выгрузка всех персональных данных пользователя."
+      },
+      {
+        "author_type": "customer",
+        "content": "В текущем отчёте часть полей не отображается."
+      }
+    ],
+    "expected_dept_id": "D14",
+    "expected_dept_name": "Приватность и персональные данные",
+    "acceptable_dept_ids": [
+      "D14",
+      "D11"
+    ],
+    "expected_top3_dept_ids": [
+      "D14",
+      "D11"
+    ],
+    "expected_kb_ids": [
+      "kb_030",
+      "kb_024"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_050",
+      "external_message_id": "bench-msg-050",
+      "external_thread_id": "bench-thread-050",
+      "content": "Нужна выгрузка всех персональных данных пользователя.\nВ текущем отчёте часть полей не отображается.",
+      "force_new_ticket": true
+    },
+    "notes": "Смешанное обращение: в одном тикете несколько тем, первичный маршрут выбран по основной задаче.",
+    "tags": [],
+    "text": "Нужна выгрузка всех персональных данных пользователя.\nВ текущем отчёте часть полей не отображается."
+  },
+  {
+    "id": "triage70_051",
+    "case_type": "mixed",
+    "content": "После обновления мобильного приложения оно вылетает.\nПуш-уведомления тоже перестали приходить.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "После обновления мобильного приложения оно вылетает."
+      },
+      {
+        "author_type": "customer",
+        "content": "Пуш-уведомления тоже перестали приходить."
+      }
+    ],
+    "expected_dept_id": "D09",
+    "expected_dept_name": "Мобильное приложение",
+    "acceptable_dept_ids": [
+      "D09",
+      "D12",
+      "D08"
+    ],
+    "expected_top3_dept_ids": [
+      "D09",
+      "D12",
+      "D08"
+    ],
+    "expected_kb_ids": [
+      "kb_018",
+      "kb_020"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_051",
+      "external_message_id": "bench-msg-051",
+      "external_thread_id": "bench-thread-051",
+      "content": "После обновления мобильного приложения оно вылетает.\nПуш-уведомления тоже перестали приходить.",
+      "force_new_ticket": true
+    },
+    "notes": "Смешанное обращение: в одном тикете несколько тем, первичный маршрут выбран по основной задаче.",
+    "tags": [],
+    "text": "После обновления мобильного приложения оно вылетает.\nПуш-уведомления тоже перестали приходить."
+  },
+  {
+    "id": "triage70_052",
+    "case_type": "mixed",
+    "content": "Сервис был недоступен два часа.\nИз-за этого не прошла часть платежей, нужна компенсация.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Сервис был недоступен два часа."
+      },
+      {
+        "author_type": "customer",
+        "content": "Из-за этого не прошла часть платежей, нужна компенсация."
+      }
+    ],
+    "expected_dept_id": "D18",
+    "expected_dept_name": "Инциденты и массовые сбои",
+    "acceptable_dept_ids": [
+      "D18",
+      "D02",
+      "D04"
+    ],
+    "expected_top3_dept_ids": [
+      "D18",
+      "D02",
+      "D04"
+    ],
+    "expected_kb_ids": [
+      "kb_037",
+      "kb_005",
+      "kb_009"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_052",
+      "external_message_id": "bench-msg-052",
+      "external_thread_id": "bench-thread-052",
+      "content": "Сервис был недоступен два часа.\nИз-за этого не прошла часть платежей, нужна компенсация.",
+      "force_new_ticket": true
+    },
+    "notes": "Смешанное обращение: в одном тикете несколько тем, первичный маршрут выбран по основной задаче.",
+    "tags": [],
+    "text": "Сервис был недоступен два часа.\nИз-за этого не прошла часть платежей, нужна компенсация."
+  },
+  {
+    "id": "triage70_053",
+    "case_type": "mixed",
+    "content": "Наш контент отклонили, а менеджер говорит, что можно согласовать текст договора.\nНужно понять правила модерации и можно ли обжаловать решение.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Наш контент отклонили, а менеджер говорит, что можно согласовать текст договора."
+      },
+      {
+        "author_type": "customer",
+        "content": "Нужно понять правила модерации и можно ли обжаловать решение."
+      }
+    ],
+    "expected_dept_id": "D19",
+    "expected_dept_name": "Контент и модерация",
+    "acceptable_dept_ids": [
+      "D19",
+      "D15"
+    ],
+    "expected_top3_dept_ids": [
+      "D19",
+      "D15"
+    ],
+    "expected_kb_ids": [
+      "kb_039",
+      "kb_040",
+      "kb_031"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_053",
+      "external_message_id": "bench-msg-053",
+      "external_thread_id": "bench-thread-053",
+      "content": "Наш контент отклонили, а менеджер говорит, что можно согласовать текст договора.\nНужно понять правила модерации и можно ли обжаловать решение.",
+      "force_new_ticket": true
+    },
+    "notes": "Смешанное обращение: в одном тикете несколько тем, первичный маршрут выбран по основной задаче.",
+    "tags": [],
+    "text": "Наш контент отклонили, а менеджер говорит, что можно согласовать текст договора.\nНужно понять правила модерации и можно ли обжаловать решение."
+  },
+  {
+    "id": "triage70_054",
+    "case_type": "mixed",
+    "content": "Мы хотим купить корпоративный тариф.\nПеред этим нужна короткая демонстрация и обучение команды.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Мы хотим купить корпоративный тариф."
+      },
+      {
+        "author_type": "customer",
+        "content": "Перед этим нужна короткая демонстрация и обучение команды."
+      }
+    ],
+    "expected_dept_id": "D17",
+    "expected_dept_name": "Продажи и коммерческие вопросы",
+    "acceptable_dept_ids": [
+      "D17",
+      "D16"
+    ],
+    "expected_top3_dept_ids": [
+      "D17",
+      "D16"
+    ],
+    "expected_kb_ids": [
+      "kb_035",
+      "kb_033"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_054",
+      "external_message_id": "bench-msg-054",
+      "external_thread_id": "bench-thread-054",
+      "content": "Мы хотим купить корпоративный тариф.\nПеред этим нужна короткая демонстрация и обучение команды.",
+      "force_new_ticket": true
+    },
+    "notes": "Смешанное обращение: в одном тикете несколько тем, первичный маршрут выбран по основной задаче.",
+    "tags": [],
+    "text": "Мы хотим купить корпоративный тариф.\nПеред этим нужна короткая демонстрация и обучение команды."
+  },
+  {
+    "id": "triage70_055",
+    "case_type": "mixed",
+    "content": "В правилах модерации не хватает примеров.\nПредлагаю добавить подсказку прямо при создании публикации.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "В правилах модерации не хватает примеров."
+      },
+      {
+        "author_type": "customer",
+        "content": "Предлагаю добавить подсказку прямо при создании публикации."
+      }
+    ],
+    "expected_dept_id": "D20",
+    "expected_dept_name": "Обратная связь и запросы на фичи",
+    "acceptable_dept_ids": [
+      "D20",
+      "D19"
+    ],
+    "expected_top3_dept_ids": [
+      "D20",
+      "D19"
+    ],
+    "expected_kb_ids": [
+      "kb_042",
+      "kb_039"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_055",
+      "external_message_id": "bench-msg-055",
+      "external_thread_id": "bench-thread-055",
+      "content": "В правилах модерации не хватает примеров.\nПредлагаю добавить подсказку прямо при создании публикации.",
+      "force_new_ticket": true
+    },
+    "notes": "Смешанное обращение: в одном тикете несколько тем, первичный маршрут выбран по основной задаче.",
+    "tags": [],
+    "text": "В правилах модерации не хватает примеров.\nПредлагаю добавить подсказку прямо при создании публикации."
+  },
+  {
+    "id": "triage70_056",
+    "case_type": "kb_dependent",
+    "content": "Переехал на новый телефон, 2FA-код не приходит, а резервные коды не сохранились. Нужна инструкция восстановления доступа.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Переехал на новый телефон, 2FA-код не приходит, а резервные коды не сохранились. Нужна инструкция восстановления доступа."
+      }
+    ],
+    "expected_dept_id": "D01",
+    "expected_dept_name": "Аккаунт и аутентификация",
+    "acceptable_dept_ids": [
+      "D01"
+    ],
+    "expected_top3_dept_ids": [
+      "D01"
+    ],
+    "expected_kb_ids": [
+      "kb_003",
+      "kb_001",
+      "kb_004"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_056",
+      "external_message_id": "bench-msg-056",
+      "external_thread_id": "bench-thread-056",
+      "content": "Переехал на новый телефон, 2FA-код не приходит, а резервные коды не сохранились. Нужна инструкция восстановления доступа.",
+      "force_new_ticket": true
+    },
+    "notes": "Обращение требует подбора конкретных статей базы знаний.",
+    "tags": [],
+    "text": "Переехал на новый телефон, 2FA-код не приходит, а резервные коды не сохранились. Нужна инструкция восстановления доступа."
+  },
+  {
+    "id": "triage70_057",
+    "case_type": "kb_dependent",
+    "content": "Оплата через СБП зависает после подтверждения в банке. Нужны возможные причины и что проверить перед повторной оплатой.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Оплата через СБП зависает после подтверждения в банке. Нужны возможные причины и что проверить перед повторной оплатой."
+      }
+    ],
+    "expected_dept_id": "D02",
+    "expected_dept_name": "Оплата и биллинг",
+    "acceptable_dept_ids": [
+      "D02"
+    ],
+    "expected_top3_dept_ids": [
+      "D02"
+    ],
+    "expected_kb_ids": [
+      "kb_005",
+      "kb_002"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_057",
+      "external_message_id": "bench-msg-057",
+      "external_thread_id": "bench-thread-057",
+      "content": "Оплата через СБП зависает после подтверждения в банке. Нужны возможные причины и что проверить перед повторной оплатой.",
+      "force_new_ticket": true
+    },
+    "notes": "Обращение требует подбора конкретных статей базы знаний.",
+    "tags": [],
+    "text": "Оплата через СБП зависает после подтверждения в банке. Нужны возможные причины и что проверить перед повторной оплатой."
+  },
+  {
+    "id": "triage70_058",
+    "case_type": "kb_dependent",
+    "content": "Заканчивается пробный период, хочу понять, когда включится автопродление и как перейти на другой тариф без потери данных.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Заканчивается пробный период, хочу понять, когда включится автопродление и как перейти на другой тариф без потери данных."
+      }
+    ],
+    "expected_dept_id": "D03",
+    "expected_dept_name": "Подписка и тарифы",
+    "acceptable_dept_ids": [
+      "D03"
+    ],
+    "expected_top3_dept_ids": [
+      "D03"
+    ],
+    "expected_kb_ids": [
+      "kb_008",
+      "kb_007"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_058",
+      "external_message_id": "bench-msg-058",
+      "external_thread_id": "bench-thread-058",
+      "content": "Заканчивается пробный период, хочу понять, когда включится автопродление и как перейти на другой тариф без потери данных.",
+      "force_new_ticket": true
+    },
+    "notes": "Обращение требует подбора конкретных статей базы знаний.",
+    "tags": [],
+    "text": "Заканчивается пробный период, хочу понять, когда включится автопродление и как перейти на другой тариф без потери данных."
+  },
+  {
+    "id": "triage70_059",
+    "case_type": "kb_dependent",
+    "content": "Возврат одобрен, но прошло 8 рабочих дней. Нужны сроки и что делать, если деньги не вернулись.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Возврат одобрен, но прошло 8 рабочих дней. Нужны сроки и что делать, если деньги не вернулись."
+      }
+    ],
+    "expected_dept_id": "D04",
+    "expected_dept_name": "Возвраты и чарджбеки",
+    "acceptable_dept_ids": [
+      "D04"
+    ],
+    "expected_top3_dept_ids": [
+      "D04"
+    ],
+    "expected_kb_ids": [
+      "kb_009",
+      "kb_010"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_059",
+      "external_message_id": "bench-msg-059",
+      "external_thread_id": "bench-thread-059",
+      "content": "Возврат одобрен, но прошло 8 рабочих дней. Нужны сроки и что делать, если деньги не вернулись.",
+      "force_new_ticket": true
+    },
+    "notes": "Обращение требует подбора конкретных статей базы знаний.",
+    "tags": [],
+    "text": "Возврат одобрен, но прошло 8 рабочих дней. Нужны сроки и что делать, если деньги не вернулись."
+  },
+  {
+    "id": "triage70_060",
+    "case_type": "kb_dependent",
+    "content": "При API-запросах часто получаю 429 и иногда 5xx. Нужны лимиты и рекомендации по повторным запросам.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "При API-запросах часто получаю 429 и иногда 5xx. Нужны лимиты и рекомендации по повторным запросам."
+      }
+    ],
+    "expected_dept_id": "D10",
+    "expected_dept_name": "Интеграции и API",
+    "acceptable_dept_ids": [
+      "D10"
+    ],
+    "expected_top3_dept_ids": [
+      "D10"
+    ],
+    "expected_kb_ids": [
+      "kb_022",
+      "kb_021"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_060",
+      "external_message_id": "bench-msg-060",
+      "external_thread_id": "bench-thread-060",
+      "content": "При API-запросах часто получаю 429 и иногда 5xx. Нужны лимиты и рекомендации по повторным запросам.",
+      "force_new_ticket": true
+    },
+    "notes": "Обращение требует подбора конкретных статей базы знаний.",
+    "tags": [],
+    "text": "При API-запросах часто получаю 429 и иногда 5xx. Нужны лимиты и рекомендации по повторным запросам."
+  },
+  {
+    "id": "triage70_061",
+    "case_type": "kb_dependent",
+    "content": "Экспорт отчёта падает только за большой период. Нужны ограничения выгрузки и возможные обходные варианты.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Экспорт отчёта падает только за большой период. Нужны ограничения выгрузки и возможные обходные варианты."
+      }
+    ],
+    "expected_dept_id": "D11",
+    "expected_dept_name": "Данные, отчёты и аналитика",
+    "acceptable_dept_ids": [
+      "D11"
+    ],
+    "expected_top3_dept_ids": [
+      "D11"
+    ],
+    "expected_kb_ids": [
+      "kb_023",
+      "kb_024"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_061",
+      "external_message_id": "bench-msg-061",
+      "external_thread_id": "bench-thread-061",
+      "content": "Экспорт отчёта падает только за большой период. Нужны ограничения выгрузки и возможные обходные варианты.",
+      "force_new_ticket": true
+    },
+    "notes": "Обращение требует подбора конкретных статей базы знаний.",
+    "tags": [],
+    "text": "Экспорт отчёта падает только за большой период. Нужны ограничения выгрузки и возможные обходные варианты."
+  },
+  {
+    "id": "triage70_062",
+    "case_type": "kb_dependent",
+    "content": "Нужно получить копию всех данных по аккаунту в машиночитаемом виде.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Нужно получить копию всех данных по аккаунту в машиночитаемом виде."
+      }
+    ],
+    "expected_dept_id": "D14",
+    "expected_dept_name": "Приватность и персональные данные",
+    "acceptable_dept_ids": [
+      "D14"
+    ],
+    "expected_top3_dept_ids": [
+      "D14"
+    ],
+    "expected_kb_ids": [
+      "kb_030",
+      "kb_029"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_062",
+      "external_message_id": "bench-msg-062",
+      "external_thread_id": "bench-thread-062",
+      "content": "Нужно получить копию всех данных по аккаунту в машиночитаемом виде.",
+      "force_new_ticket": true
+    },
+    "notes": "Обращение требует подбора конкретных статей базы знаний.",
+    "tags": [],
+    "text": "Нужно получить копию всех данных по аккаунту в машиночитаемом виде."
+  },
+  {
+    "id": "triage70_063",
+    "case_type": "kb_dependent",
+    "content": "Где посмотреть актуальный статус массового сбоя и есть ли временное решение, пока сервис восстанавливается?",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Где посмотреть актуальный статус массового сбоя и есть ли временное решение, пока сервис восстанавливается?"
+      }
+    ],
+    "expected_dept_id": "D18",
+    "expected_dept_name": "Инциденты и массовые сбои",
+    "acceptable_dept_ids": [
+      "D18"
+    ],
+    "expected_top3_dept_ids": [
+      "D18"
+    ],
+    "expected_kb_ids": [
+      "kb_037",
+      "kb_038"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_063",
+      "external_message_id": "bench-msg-063",
+      "external_thread_id": "bench-thread-063",
+      "content": "Где посмотреть актуальный статус массового сбоя и есть ли временное решение, пока сервис восстанавливается?",
+      "force_new_ticket": true
+    },
+    "notes": "Обращение требует подбора конкретных статей базы знаний.",
+    "tags": [],
+    "text": "Где посмотреть актуальный статус массового сбоя и есть ли временное решение, пока сервис восстанавливается?"
+  },
+  {
+    "id": "triage70_064",
+    "case_type": "kb_dependent",
+    "content": "Хочу обжаловать отклонение публикации: какие правила применяются и куда отправить апелляцию?",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Хочу обжаловать отклонение публикации: какие правила применяются и куда отправить апелляцию?"
+      }
+    ],
+    "expected_dept_id": "D19",
+    "expected_dept_name": "Контент и модерация",
+    "acceptable_dept_ids": [
+      "D19"
+    ],
+    "expected_top3_dept_ids": [
+      "D19"
+    ],
+    "expected_kb_ids": [
+      "kb_039",
+      "kb_040"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_064",
+      "external_message_id": "bench-msg-064",
+      "external_thread_id": "bench-thread-064",
+      "content": "Хочу обжаловать отклонение публикации: какие правила применяются и куда отправить апелляцию?",
+      "force_new_ticket": true
+    },
+    "notes": "Обращение требует подбора конкретных статей базы знаний.",
+    "tags": [],
+    "text": "Хочу обжаловать отклонение публикации: какие правила применяются и куда отправить апелляцию?"
+  },
+  {
+    "id": "triage70_065",
+    "case_type": "kb_dependent",
+    "content": "Как правильно оформить запрос на новую функцию, чтобы его рассмотрела продуктовая команда?",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Как правильно оформить запрос на новую функцию, чтобы его рассмотрела продуктовая команда?"
+      }
+    ],
+    "expected_dept_id": "D20",
+    "expected_dept_name": "Обратная связь и запросы на фичи",
+    "acceptable_dept_ids": [
+      "D20"
+    ],
+    "expected_top3_dept_ids": [
+      "D20"
+    ],
+    "expected_kb_ids": [
+      "kb_042",
+      "kb_041"
+    ],
+    "expected_needs_review": false,
+    "expected_confidence_band": "medium_high",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_065",
+      "external_message_id": "bench-msg-065",
+      "external_thread_id": "bench-thread-065",
+      "content": "Как правильно оформить запрос на новую функцию, чтобы его рассмотрела продуктовая команда?",
+      "force_new_ticket": true
+    },
+    "notes": "Обращение требует подбора конкретных статей базы знаний.",
+    "tags": [],
+    "text": "Как правильно оформить запрос на новую функцию, чтобы его рассмотрела продуктовая команда?"
+  },
+  {
+    "id": "triage70_066",
+    "case_type": "nonstandard",
+    "content": "ВСЁ СЛОМАЛОСЬ!!! Я нажал какую-то кнопку, теперь кабинет странный, отчёты пустые, а на телефоне всё мигает. Помогите 😡",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "ВСЁ СЛОМАЛОСЬ!!! Я нажал какую-то кнопку, теперь кабинет странный, отчёты пустые, а на телефоне всё мигает. Помогите 😡"
+      }
+    ],
+    "expected_dept_id": "D07",
+    "expected_dept_name": "Технические проблемы и ошибки (общие)",
+    "acceptable_dept_ids": [
+      "D07",
+      "D08",
+      "D09",
+      "D11"
+    ],
+    "expected_top3_dept_ids": [
+      "D07",
+      "D08",
+      "D09"
+    ],
+    "expected_kb_ids": [
+      "kb_041",
+      "kb_016"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_066",
+      "external_message_id": "bench-msg-066",
+      "external_thread_id": "bench-thread-066",
+      "content": "ВСЁ СЛОМАЛОСЬ!!! Я нажал какую-то кнопку, теперь кабинет странный, отчёты пустые, а на телефоне всё мигает. Помогите 😡",
+      "force_new_ticket": true
+    },
+    "notes": "Эмоциональное и размытое обращение; нужен сбор деталей.",
+    "tags": [],
+    "text": "ВСЁ СЛОМАЛОСЬ!!! Я нажал какую-то кнопку, теперь кабинет странный, отчёты пустые, а на телефоне всё мигает. Помогите 😡"
+  },
+  {
+    "id": "triage70_067",
+    "case_type": "nonstandard",
+    "content": "Hi, наш backend gets 401 on refresh token flow, но только for one tenant. Token rotation maybe broken?",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Hi, наш backend gets 401 on refresh token flow, но только for one tenant. Token rotation maybe broken?"
+      }
+    ],
+    "expected_dept_id": "D10",
+    "expected_dept_name": "Интеграции и API",
+    "acceptable_dept_ids": [
+      "D10",
+      "D01"
+    ],
+    "expected_top3_dept_ids": [
+      "D10",
+      "D01"
+    ],
+    "expected_kb_ids": [
+      "kb_021",
+      "kb_022"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_067",
+      "external_message_id": "bench-msg-067",
+      "external_thread_id": "bench-thread-067",
+      "content": "Hi, наш backend gets 401 on refresh token flow, но только for one tenant. Token rotation maybe broken?",
+      "force_new_ticket": true
+    },
+    "notes": "Смешение русского и английского, техническая терминология API.",
+    "tags": [],
+    "text": "Hi, наш backend gets 401 on refresh token flow, но только for one tenant. Token rotation maybe broken?"
+  },
+  {
+    "id": "triage70_068",
+    "case_type": "nonstandard",
+    "content": "Я отправлял скрин, но тут он не прикрепился. Там красная ошибка в правом углу после сохранения, больше ничего не знаю.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Я отправлял скрин, но тут он не прикрепился. Там красная ошибка в правом углу после сохранения, больше ничего не знаю."
+      }
+    ],
+    "expected_dept_id": "D07",
+    "expected_dept_name": "Технические проблемы и ошибки (общие)",
+    "acceptable_dept_ids": [
+      "D07"
+    ],
+    "expected_top3_dept_ids": [
+      "D07"
+    ],
+    "expected_kb_ids": [
+      "kb_016",
+      "kb_015"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_068",
+      "external_message_id": "bench-msg-068",
+      "external_thread_id": "bench-thread-068",
+      "content": "Я отправлял скрин, но тут он не прикрепился. Там красная ошибка в правом углу после сохранения, больше ничего не знаю.",
+      "force_new_ticket": true
+    },
+    "notes": "Обращение с отсутствующим вложением; требуется уточнение и повторная отправка скриншота.",
+    "tags": [],
+    "text": "Я отправлял скрин, но тут он не прикрепился. Там красная ошибка в правом углу после сохранения, больше ничего не знаю."
+  },
+  {
+    "id": "triage70_069",
+    "case_type": "nonstandard",
+    "content": "Передайте кому-нибудь: клиент зол, менеджер в отпуске, договор горит, доступы не выдали, обучение не провели.",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Передайте кому-нибудь: клиент зол, менеджер в отпуске, договор горит, доступы не выдали, обучение не провели."
+      }
+    ],
+    "expected_dept_id": "D16",
+    "expected_dept_name": "Онбординг и обучение",
+    "acceptable_dept_ids": [
+      "D16",
+      "D17",
+      "D01"
+    ],
+    "expected_top3_dept_ids": [
+      "D16",
+      "D17",
+      "D01"
+    ],
+    "expected_kb_ids": [
+      "kb_033",
+      "kb_035",
+      "kb_001"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_069",
+      "external_message_id": "bench-msg-069",
+      "external_thread_id": "bench-thread-069",
+      "content": "Передайте кому-нибудь: клиент зол, менеджер в отпуске, договор горит, доступы не выдали, обучение не провели.",
+      "force_new_ticket": true
+    },
+    "notes": "Описан организационный хаос, но основной запрос — онбординг и запуск клиента.",
+    "tags": [],
+    "text": "Передайте кому-нибудь: клиент зол, менеджер в отпуске, договор горит, доступы не выдали, обучение не провели."
+  },
+  {
+    "id": "triage70_070",
+    "case_type": "nonstandard",
+    "content": "Пост исчез, комментарии странные, кто-то жалуется, но я ничего не нарушал. Это вообще законно?",
+    "customer_messages": [
+      {
+        "author_type": "customer",
+        "content": "Пост исчез, комментарии странные, кто-то жалуется, но я ничего не нарушал. Это вообще законно?"
+      }
+    ],
+    "expected_dept_id": "D19",
+    "expected_dept_name": "Контент и модерация",
+    "acceptable_dept_ids": [
+      "D19",
+      "D15",
+      "D13"
+    ],
+    "expected_top3_dept_ids": [
+      "D19",
+      "D15",
+      "D13"
+    ],
+    "expected_kb_ids": [
+      "kb_040",
+      "kb_039",
+      "kb_031"
+    ],
+    "expected_needs_review": true,
+    "expected_confidence_band": "low",
+    "ingest_payload": {
+      "channel": "api_test",
+      "integration_id": "mvp",
+      "sender_ref": "bench_user_070",
+      "external_message_id": "bench-msg-070",
+      "external_thread_id": "bench-thread-070",
+      "content": "Пост исчез, комментарии странные, кто-то жалуется, но я ничего не нарушал. Это вообще законно?",
+      "force_new_ticket": true
+    },
+    "notes": "Нестандартная формулировка с модерацией, юридическим подтекстом и возможной жалобой.",
+    "tags": [],
+    "text": "Пост исчез, комментарии странные, кто-то жалуется, но я ничего не нарушал. Это вообще законно?"
+  }
+]
